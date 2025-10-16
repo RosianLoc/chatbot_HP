@@ -8,4 +8,4 @@
 
 - Dùng lệnh **`npm run dev`** để khởi động dự án.
 
-Sau khi chạy, mở trình duyệt tại địa chỉ hiển thị (thường là **http://localhost:5173**).
+Sau khi chạy, mở trình duyệt tại địa chỉ (**http://localhost:5173**).
