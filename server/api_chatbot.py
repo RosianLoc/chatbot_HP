@@ -2,7 +2,7 @@ from openai import OpenAI
 
 # Call API
 client = OpenAI(
-    api_key = ""
+    api_key = ''
 )
 def ask_bot(question: str) -> str:
     try:
@@ -13,7 +13,7 @@ def ask_bot(question: str) -> str:
                 {"role": "user", "content": question},
             ],
             temperature = 0.7,
-            max_tokens = 50
+            max_tokens = 2
         )
         print(completion)  
         answer = completion.choices[0].message.content
