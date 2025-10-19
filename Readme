@@ -1,3 +1,0 @@
-Terminal1: python server/server.py 
-Terminal2: python websocket/ws_server.py
-Live Server: Go live HTML

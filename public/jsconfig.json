@@ -3,7 +3,7 @@
     "baseUrl": ".",
     "paths": {
       "@/*": ["src/*"],
-      "@component/*": ["src/Component/*"],
+      "@component/*": ["src/app/Component/*"],
       "@assets/*": ["src/assets/*"],
       "@data/*": ["src/Data/*"]
     }

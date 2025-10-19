@@ -14,5 +14,15 @@ html, body {
 .scrollbar-hide::-webkit-scrollbar {
   display: none;            
 }
+.gradient-bg {
+  background: linear-gradient(135deg, #4B5563 0%, #1F2937 100%);
+}
 
+@keyframes marquee {
+  0%   { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
 
+}
+.animate-marquee {
+  animation: marquee 10s linear infinite;
+}
